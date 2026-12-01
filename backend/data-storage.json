@@ -1,0 +1,49 @@
+{
+  "quotes": [
+    {
+      "id": "QUOTE-1792074967750-CB9J0",
+      "name": "Jean Dupont",
+      "email": "jean.dupont@email.fr",
+      "phone": "0612345678",
+      "address": "",
+      "postalCode": "68330",
+      "city": "Huningue",
+      "serviceType": "Isolation Thermique (ITE)",
+      "propertyType": "Maison individuelle",
+      "surfaceArea": 110,
+      "budgetRange": "11 880 € - 16 500 €",
+      "projectDetails": "Demande d'estimation pour 110 m² de Isolation Thermique (ITE) (Maison individuelle) à Huningue.",
+      "status": "NOUVEAU",
+      "createdAt": "2026-10-15T14:36:07.750Z"
+    },
+    {
+      "id": "QUOTE-1792060380577-B4H9Q",
+      "name": "Jean Test",
+      "email": "jean.test@example.com",
+      "phone": "0612345678",
+      "address": "",
+      "postalCode": "68330",
+      "city": "Huningue",
+      "serviceType": "Isolation Thermique (ITE)",
+      "propertyType": "Maison individuelle",
+      "surfaceArea": 100,
+      "budgetRange": "10 800 € - 15 000 €",
+      "projectDetails": "Demande d'estimation pour 100 m² de Isolation Thermique (ITE) (Maison individuelle) à Huningue.",
+      "status": "NOUVEAU",
+      "createdAt": "2026-10-15T10:33:00.577Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "MSG-1792063306181-EOB2U",
+      "name": "Client Alsace",
+      "email": "contact@alsace-reno.fr",
+      "phone": "0698765432",
+      "subject": "Renseignement Ravalement",
+      "message": "Bonjour, je souhaite refaire la façade de ma maison à Saint-Louis.",
+      "status": "NON_LU",
+      "createdAt": "2026-10-15T11:21:46.181Z"
+    }
+  ],
+  "updatedAt": "2026-10-15T14:36:07.750Z"
+}
