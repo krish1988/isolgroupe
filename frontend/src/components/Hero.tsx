@@ -45,7 +45,7 @@ export default function Hero() {
       <div className="container hero-content">
         {/* Brand Architectural Badge */}
         <div className="hero-badge-brand">
-          <Sparkles size={14} color="var(--isol-blue-light)" />
+          <Sparkles size={14} color="#60a5fa" />
           <span>VOS PROJETS, NOTRE EXPERTISE • HUNINGUE (68)</span>
         </div>
 
@@ -74,27 +74,17 @@ export default function Hero() {
         </div>
 
         {/* Key Credentials Strip */}
-        <div style={{
-          display: 'flex',
-          justifyContent: 'center',
-          alignItems: 'center',
-          gap: '36px',
-          flexWrap: 'wrap',
-          fontSize: '13.5px',
-          color: 'var(--text-secondary)',
-          fontFamily: 'var(--font-serif-luxury)',
-          letterSpacing: '1px'
-        }}>
+        <div className="hero-credentials-strip">
           <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <ShieldCheck size={16} color="var(--isol-blue-light)" />
+            <ShieldCheck size={16} color="#60a5fa" />
             Garantie Décennale 10 Ans
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <Award size={16} color="var(--isol-green-bright)" />
+            <Award size={16} color="#4ade80" />
             Qualification RGE Qualibat
           </span>
           <span style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <MapPin size={16} color="var(--isol-blue-light)" />
+            <MapPin size={16} color="#60a5fa" />
             Atelier à Huningue (68330)
           </span>
         </div>

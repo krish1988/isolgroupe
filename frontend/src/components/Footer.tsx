@@ -51,11 +51,12 @@ export default function Footer() {
           <div>
             <h4 className="footer-luxury-title">Accès Rapide</h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '14px' }}>
+              <li><a href="#galerie" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Galerie de Réalisations</a></li>
               <li><a href="#showcase" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Avant / Après Travaux</a></li>
               <li><a href="#estimation" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Configurateur de Devis</a></li>
               <li><a href="#methode" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Notre Démarche en 4 Étapes</a></li>
-              <li><a href="#secteur" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Secteur Haut-Rhin (68)</a></li>
               <li><a href="#contact" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Nous Contacter</a></li>
+              <li><a href="/admin" style={{ color: 'var(--isol-blue-light)', textDecoration: 'none', fontWeight: 600 }}>Espace Admin</a></li>
             </ul>
           </div>
 

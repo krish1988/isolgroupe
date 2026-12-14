@@ -37,10 +37,10 @@ export default function Navbar() {
           {/* Luxury Editorial Nav Links */}
           <ul className="nav-links-luxury">
             <li><a href="#metiers" className="nav-link-item">Les Métiers</a></li>
+            <li><a href="#galerie" className="nav-link-item">Galerie</a></li>
             <li><a href="#showcase" className="nav-link-item">Avant / Après</a></li>
             <li><a href="#estimation" className="nav-link-item">Estimation</a></li>
             <li><a href="#methode" className="nav-link-item">Méthodologie</a></li>
-            <li><a href="#secteur" className="nav-link-item">Haut-Rhin &amp; Bâle</a></li>
             <li><a href="#contact" className="nav-link-item">Contact</a></li>
           </ul>
 
@@ -115,6 +115,10 @@ export default function Navbar() {
                 <span>Les 7 Corps d&apos;État</span>
                 <ArrowRight size={14} color="var(--isol-blue-light)" />
               </a>
+              <a href="#galerie" onClick={() => setMobileOpen(false)} className="mobile-nav-item">
+                <span>Galerie de Réalisations</span>
+                <ArrowRight size={14} color="var(--isol-blue-light)" />
+              </a>
               <a href="#showcase" onClick={() => setMobileOpen(false)} className="mobile-nav-item">
                 <span>Transformation Avant / Après</span>
                 <ArrowRight size={14} color="var(--isol-blue-light)" />
@@ -125,10 +129,6 @@ export default function Navbar() {
               </a>
               <a href="#methode" onClick={() => setMobileOpen(false)} className="mobile-nav-item">
                 <span>Notre Méthodologie en 4 Étapes</span>
-                <ArrowRight size={14} color="var(--isol-blue-light)" />
-              </a>
-              <a href="#secteur" onClick={() => setMobileOpen(false)} className="mobile-nav-item">
-                <span>Secteur Huningue &amp; Frontière Bâle</span>
                 <ArrowRight size={14} color="var(--isol-blue-light)" />
               </a>
               <a href="#contact" onClick={() => setMobileOpen(false)} className="mobile-nav-item">
