@@ -1,0 +1,57 @@
+{
+  "id": "/admin",
+  "name": "ISOL GROUPE — Admin Studio",
+  "short_name": "ISOL Admin",
+  "description": "Application d'administration ISOL GROUPE : téléversement photos chantier, gestion galerie, devis et messages clients.",
+  "start_url": "/admin",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d5bbd",
+  "theme_color": "#0d5bbd",
+  "lang": "fr",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Admin Galerie",
+      "short_name": "Galerie",
+      "description": "Ouvrir la gestion des photos ISOL GROUPE",
+      "url": "/admin",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Site Public",
+      "short_name": "Site",
+      "description": "Voir le site public ISOL GROUPE",
+      "url": "/#galerie",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
+

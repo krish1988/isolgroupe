@@ -30,6 +30,7 @@ import {
   Camera,
 } from 'lucide-react';
 import { useTheme } from '@/context/ThemeContext';
+import AdminPwaInstall from '@/components/AdminPwaInstall';
 import {
   API_BASE_URL,
   GALLERY_CATEGORIES,
@@ -722,6 +723,9 @@ export default function AdminPage() {
               ← Retour au site public ISOL GROUPE
             </Link>
           </div>
+          <div style={{ marginTop: '16px' }}>
+            <AdminPwaInstall />
+          </div>
         </div>
       </div>
     );
@@ -737,8 +741,8 @@ export default function AdminPage() {
       {/* Compact Sticky Topbar */}
       <header className="admin-topbar">
         <div className="container admin-topbar-inner">
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <Link href="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
+          <div className="admin-topbar-brand">
+            <Link href="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', minWidth: 0 }}>
               <Image
                 src={theme === 'dark' ? '/logo-horizontal-dark.svg' : '/logo-horizontal.svg'}
                 alt="ISOL GROUPE"
@@ -796,6 +800,8 @@ export default function AdminPage() {
       </header>
 
       <main className="container admin-main-content">
+        <AdminPwaInstall />
+
         {/* Compact 2x2 Mobile / 4-col Desktop KPI Stats */}
         <div className="admin-stats-grid">
           <div className="card-prestige admin-stat-card" onClick={() => setActiveTab('gallery')} style={{ cursor: 'pointer' }}>
@@ -1025,7 +1031,7 @@ export default function AdminPage() {
                             title={item.featured ? 'Retirer de la une' : 'Mettre à la une'}
                           >
                             <Star size={14} fill={item.featured ? 'currentColor' : 'none'} />
-                            <span>{item.featured ? 'À la une' : 'Vedette'}</span>
+                            <span>{item.featured ? 'Une' : 'Vedette'}</span>
                           </button>
 
                           <button
@@ -1044,7 +1050,7 @@ export default function AdminPage() {
                               onClick={() => handleDelete(item.id)}
                               className="admin-action-btn danger-confirm"
                             >
-                              Supprimer ?
+                              Confirmer
                             </button>
                           ) : (
                             <button
