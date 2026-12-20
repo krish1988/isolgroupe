@@ -148,11 +148,15 @@ export default function AdminPage() {
 
   const fetchAllData = useCallback(async () => {
     setLoadingData(true);
+    const authHeaders = {
+      'x-admin-email': adminEmail,
+      'x-admin-pass': adminPassword,
+    };
     try {
       const [galRes, quotesRes, contactsRes] = await Promise.all([
         fetch(`${API_BASE_URL}/gallery`, { cache: 'no-store' }),
-        fetch(`${API_BASE_URL}/quotes`, { cache: 'no-store' }),
-        fetch(`${API_BASE_URL}/contact`, { cache: 'no-store' }),
+        fetch(`${API_BASE_URL}/quotes`, { cache: 'no-store', headers: authHeaders }),
+        fetch(`${API_BASE_URL}/contact`, { cache: 'no-store', headers: authHeaders }),
       ]);
 
       if (galRes.ok) {
@@ -168,11 +172,11 @@ export default function AdminPage() {
         setContacts(Array.isArray(cData) ? cData : []);
       }
     } catch {
-      showToast('error', 'Impossible de joindre le serveur API (port 4000).');
+      showToast('error', 'Impossible de joindre le serveur API.');
     } finally {
       setLoadingData(false);
     }
-  }, [showToast]);
+  }, [adminEmail, adminPassword, showToast]);
 
   // Restore session if already signed in
   useEffect(() => {

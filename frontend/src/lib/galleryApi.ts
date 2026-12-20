@@ -20,7 +20,8 @@ export const GALLERY_CATEGORIES = [
 ] as const;
 
 export const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000/api';
+  process.env.NEXT_PUBLIC_API_URL ||
+  'https://itdihktltzmoulmdbkeh.supabase.co/functions/v1/api';
 
 export function getApiOrigin(): string {
   return API_BASE_URL.replace(/\/api\/?$/, '');
