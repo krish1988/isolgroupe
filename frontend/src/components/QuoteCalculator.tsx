@@ -76,10 +76,7 @@ export default function QuoteCalculator() {
     };
 
     try {
-      const apiUrl =
-        process.env.NEXT_PUBLIC_API_URL ||
-        'https://itdihktltzmoulmdbkeh.supabase.co/functions/v1/api';
-      const res = await fetch(`${apiUrl}/quotes`, {
+      const res = await fetch('/api/quotes', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
