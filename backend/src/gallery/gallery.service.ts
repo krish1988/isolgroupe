@@ -1,6 +1,7 @@
 import {
   Injectable,
   BadRequestException,
+  BadGatewayException,
   NotFoundException,
   UnauthorizedException,
   Logger,
@@ -9,6 +10,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { DatabaseService, GalleryItemDocument } from '../database/database.service';
 import { CreateGalleryItemDto, UpdateGalleryItemDto } from './dto/create-gallery.dto';
+import { getS3Config, signedS3Request } from './s3-storage.helper';
 
 const ALLOWED_MIME_EXTENSIONS: Record<string, string> = {
   'image/jpeg': 'jpg',
@@ -94,11 +96,29 @@ export class GalleryService {
         throw new BadRequestException('L’image dépasse la limite de 15 Mo.');
       }
 
-      savedFileName = `${id}.${ext}`;
-      const diskPath = path.join(this.uploadsDir, savedFileName);
-      fs.writeFileSync(diskPath, buffer);
-      finalImageUrl = `/uploads/gallery/${savedFileName}`;
-      this.logger.log(`Saved uploaded gallery image: ${savedFileName} (${Math.round(buffer.length / 1024)} KB)`);
+      const s3Cfg = getS3Config();
+      if (s3Cfg) {
+        const objectKey = `gallery/${id}.${ext}`;
+        const uploadRes = await signedS3Request('PUT', objectKey, buffer, mimeType);
+        if (!uploadRes.ok) {
+          throw new BadGatewayException(
+            `Erreur AWS S3 (${uploadRes.status}): ${uploadRes.errorText || 'Upload refusé'}`,
+          );
+        }
+        savedFileName = objectKey;
+        finalImageUrl = uploadRes.publicUrl;
+        this.logger.log(
+          `Uploaded gallery image to AWS S3 (${s3Cfg.region}): ${objectKey} (${Math.round(buffer.length / 1024)} KB)`,
+        );
+      } else {
+        savedFileName = `${id}.${ext}`;
+        const diskPath = path.join(this.uploadsDir, savedFileName);
+        fs.writeFileSync(diskPath, buffer);
+        finalImageUrl = `/uploads/gallery/${savedFileName}`;
+        this.logger.log(
+          `Saved uploaded gallery image locally: ${savedFileName} (${Math.round(buffer.length / 1024)} KB)`,
+        );
+      }
     }
 
     if (!finalImageUrl) {
@@ -149,12 +169,18 @@ export class GalleryService {
     }
 
     if (deleted.fileName) {
-      const diskPath = path.join(this.uploadsDir, path.basename(deleted.fileName));
-      if (fs.existsSync(diskPath)) {
-        try {
-          fs.unlinkSync(diskPath);
-        } catch (err) {
-          this.logger.warn(`Could not delete file ${diskPath}`, err);
+      if (deleted.fileName.startsWith('gallery/') && getS3Config()) {
+        await signedS3Request('DELETE', deleted.fileName).catch((err) => {
+          this.logger.warn(`Could not delete S3 object ${deleted.fileName}`, err);
+        });
+      } else {
+        const diskPath = path.join(this.uploadsDir, path.basename(deleted.fileName));
+        if (fs.existsSync(diskPath)) {
+          try {
+            fs.unlinkSync(diskPath);
+          } catch (err) {
+            this.logger.warn(`Could not delete file ${diskPath}`, err);
+          }
         }
       }
     }

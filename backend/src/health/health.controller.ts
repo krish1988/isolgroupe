@@ -1,5 +1,6 @@
 import { Controller, Get } from '@nestjs/common';
 import { DatabaseService } from '../database/database.service';
+import { getS3Config } from '../gallery/s3-storage.helper';
 
 @Controller('health')
 export class HealthController {
@@ -7,10 +8,12 @@ export class HealthController {
 
   @Get()
   checkHealth() {
+    const s3 = getS3Config();
     return {
       status: 'ok',
       timestamp: new Date().toISOString(),
       service: 'ISOL Groupe API Backend',
+      storage: s3 ? `aws-s3 (${s3.region})` : 'local-disk',
       company: {
         name: 'ISOL GROUPE',
         tagline: 'VOS PROJETS, NOTRE EXPERTISE',
