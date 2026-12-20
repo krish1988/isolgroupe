@@ -85,12 +85,15 @@ export default function ContactSection() {
     <section id="contact" className="section">
       <div className="container">
         <div className="section-header-editorial">
-          <div className="editorial-tag">CONTACT &amp; RENDEZ-VOUS</div>
-          <h2 className="editorial-title">
+          <div className="lp-eyebrow">
+            <span className="lp-eyebrow-dot" />
+            <span>CONTACT &amp; RENDEZ-VOUS</span>
+          </div>
+          <h2 className="lp-title">
             Entrez en Contact avec <br />
             <span className="brand-gradient">Notre Bureau Technique</span>
           </h2>
-          <p className="editorial-desc">
+          <p className="lp-subtitle">
             Pour planifier une visite, demander un avis sur la faisabilité technique de votre rénovation
             ou nous faire part de vos plans d&apos;architecte.
           </p>

@@ -90,12 +90,15 @@ export default function GallerySection() {
     <section id="galerie" className="section">
       <div className="container">
         <div className="section-header-editorial">
-          <div className="editorial-tag">GALERIE DE RÉALISATIONS</div>
-          <h2 className="editorial-title">
+          <div className="lp-eyebrow">
+            <span className="lp-eyebrow-dot" />
+            <span>GALERIE DE RÉALISATIONS</span>
+          </div>
+          <h2 className="lp-title">
             Nos Chantiers d&apos;Exception <br />
             <span className="brand-gradient">en Images</span>
           </h2>
-          <p className="editorial-desc">
+          <p className="lp-subtitle">
             Parcourez nos réalisations récentes en isolation ITE, ravalement de façade, maçonnerie et rénovation intérieure
             dans le Haut-Rhin et la région frontalière de Bâle.
           </p>

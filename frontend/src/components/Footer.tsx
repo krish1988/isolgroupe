@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { Phone, Mail, MapPin, Globe, ShieldCheck } from 'lucide-react';
+import { Phone, Mail, MapPin, Globe, ShieldCheck, ArrowRight } from 'lucide-react';
 import { useTheme } from '@/context/ThemeContext';
 
 export default function Footer() {
@@ -11,23 +11,50 @@ export default function Footer() {
   return (
     <footer className="footer-prestige">
       <div className="container">
+        {/* Executive Pre-Footer CTA Banner */}
+        <div className="lp-prefooter-banner">
+          <div style={{ position: 'relative', zIndex: 1, maxWidth: '640px' }}>
+            <div className="contact-live-pill" style={{ marginBottom: '14px' }}>
+              <span className="contact-live-dot" />
+              <span>VISITE TECHNIQUE &amp; DEVIS 100% GRATUITS</span>
+            </div>
+            <h2 style={{ fontSize: 'clamp(1.75rem, 3.2vw, 2.5rem)', color: '#ffffff', fontFamily: 'var(--font-heading)', lineHeight: 1.15, marginBottom: '10px' }}>
+              Un Projet d&apos;Isolation ou de Rénovation dans le Haut-Rhin ?
+            </h2>
+            <p style={{ fontSize: '15px', color: 'rgba(241,245,249,0.85)', lineHeight: 1.6 }}>
+              Notre métreur se déplace gratuitement à Huningue, Saint-Louis, Mulhouse et en région frontalière de Bâle.
+            </p>
+          </div>
+
+          <div style={{ position: 'relative', zIndex: 1, display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+            <a href="#estimation" className="lp-prefooter-white-btn">
+              <span>Simuler mon Devis</span>
+              <ArrowRight size={16} />
+            </a>
+            <a href="tel:0962316540" className="lp-btn-green">
+              <Phone size={15} />
+              <span>09 62 31 65 40</span>
+            </a>
+          </div>
+        </div>
+
         <div className="footer-prestige-grid">
           {/* Column 1: Vector Brand Identity */}
           <div>
-            <div style={{ marginBottom: '24px', maxWidth: '320px' }}>
+            <div style={{ marginBottom: '20px', maxWidth: '240px' }}>
               <Image
-                src={theme === 'dark' ? '/logo-full-dark.svg' : '/logo-full.svg'}
+                src={theme === 'dark' ? '/logo-horizontal-dark.svg' : '/logo-horizontal.svg'}
                 alt="ISOL GROUPE"
-                width={320}
-                height={260}
-                style={{ width: '100%', height: 'auto', maxHeight: '150px', objectFit: 'contain' }}
+                width={240}
+                height={54}
+                style={{ width: '100%', height: 'auto', objectFit: 'contain' }}
               />
             </div>
-            <p style={{ color: 'var(--text-secondary)', fontSize: '14px', lineHeight: '1.7', marginBottom: '22px' }}>
-              <strong>ISOL GROUPE</strong> — Entreprise générale du bâtiment basée à Huningue (68330). 
+            <p style={{ color: 'var(--text-secondary)', fontSize: '14px', lineHeight: 1.7, marginBottom: '18px' }}>
+              <strong>ISOL GROUPE</strong> — Entreprise générale du bâtiment basée à Huningue (68330).
               Spécialistes de la rénovation intégrale, de l&apos;isolation extérieure ITE et du gros œuvre dans le Haut-Rhin et la région bâloise.
             </p>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--isol-green-light)', fontSize: '13px', fontFamily: 'var(--font-serif-luxury)', letterSpacing: '1px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--isol-green)', fontSize: '13px', fontFamily: 'var(--font-heading)', fontWeight: 700 }}>
               <ShieldCheck size={16} color="var(--isol-green-bright)" />
               <span>Garantie Décennale 10 Ans • Label RGE</span>
             </div>
@@ -55,8 +82,10 @@ export default function Footer() {
               <li><a href="#showcase" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Avant / Après Travaux</a></li>
               <li><a href="#estimation" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Configurateur de Devis</a></li>
               <li><a href="#methode" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Notre Démarche en 4 Étapes</a></li>
+              <li><a href="#avis" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Avis Clients Vérifiés</a></li>
+              <li><a href="#faq" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Questions Fréquentes</a></li>
               <li><a href="#contact" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Nous Contacter</a></li>
-              <li><a href="/admin" style={{ color: 'var(--isol-blue-light)', textDecoration: 'none', fontWeight: 600 }}>Espace Admin</a></li>
+              <li><a href="/admin" style={{ color: 'var(--isol-blue)', textDecoration: 'none', fontWeight: 700 }}>Espace Admin</a></li>
             </ul>
           </div>
 
@@ -74,7 +103,7 @@ export default function Footer() {
               </div>
               <div style={{ display: 'flex', gap: '10px' }}>
                 <Mail size={18} color="var(--isol-blue-bright)" style={{ flexShrink: 0 }} />
-                <a href="mailto:contact@isolgroupe.fr" style={{ color: 'var(--isol-blue-light)', textDecoration: 'none' }}>contact@isolgroupe.fr</a>
+                <a href="mailto:contact@isolgroupe.fr" style={{ color: 'var(--isol-blue)', textDecoration: 'none' }}>contact@isolgroupe.fr</a>
               </div>
               <div style={{ display: 'flex', gap: '10px' }}>
                 <Globe size={18} color="var(--isol-blue-bright)" style={{ flexShrink: 0 }} />
@@ -85,24 +114,24 @@ export default function Footer() {
         </div>
 
         {/* Footer Bottom Bar */}
-        <div style={{
-          borderTop: '1px solid rgba(13, 91, 189, 0.18)',
-          paddingTop: '28px',
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          flexWrap: 'wrap',
-          gap: '16px',
-          fontSize: '13px',
-          color: 'var(--text-muted)'
-        }}>
+        <div
+          style={{
+            borderTop: '1px solid rgba(13, 91, 189, 0.16)',
+            paddingTop: '26px',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            gap: '16px',
+            fontSize: '13px',
+            color: 'var(--text-muted)',
+          }}
+        >
           <div>
             © 2026 ISOL GROUPE — Tous droits réservés. Vos Projets, Notre Expertise.
           </div>
-          <div style={{ display: 'flex', gap: '20px' }}>
-            <span style={{ color: 'var(--isol-blue-light)', fontFamily: 'var(--font-serif-luxury)', letterSpacing: '1px', fontSize: '12px' }}>
-              Huningue • Saint-Louis • Mulhouse • Bâle (CH)
-            </span>
+          <div style={{ color: 'var(--isol-blue)', fontFamily: 'var(--font-heading)', fontWeight: 700, fontSize: '12.5px' }}>
+            Huningue • Saint-Louis • Mulhouse • Bâle (CH)
           </div>
         </div>
       </div>
