@@ -73,7 +73,7 @@ export default function Hero() {
 
           <p className="lp-hero-sub">
             Entreprise générale du bâtiment à Huningue (68330). Maçonnerie, ravalement de façade,
-            isolation ITE certifiée RGE et rénovation globale de prestige dans le Haut-Rhin et la région frontalière de Bâle.
+            isolation extérieure (ITE) &amp; intérieure (ITI) certifiée RGE et rénovation globale de prestige dans le Haut-Rhin et la région frontalière de Bâle.
           </p>
 
           <div className="lp-hero-ctas">
@@ -127,7 +127,7 @@ export default function Hero() {
               <Building2 size={22} />
             </div>
             <div>
-              <div className="lp-kpi-val">7 Métiers</div>
+              <div className="lp-kpi-val">8 Métiers</div>
               <div className="lp-kpi-label">Interlocuteur unique clé en main</div>
             </div>
           </div>

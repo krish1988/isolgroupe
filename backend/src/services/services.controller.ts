@@ -66,6 +66,29 @@ export class ServicesController {
         icon: 'ShieldCheck'
       },
       {
+        id: 'isolation-interieure',
+        title: 'Isolation Thermique & Phonique Intérieure (ITI)',
+        category: 'ÉNERGIE & CONFORT',
+        shortDesc: 'Doublage thermique et acoustique des murs, combles aménageables, rampants et faux plafonds sans modifier la façade.',
+        fullDesc: 'Idéale pour les appartements, maisons de caractère et façades préservées, notre isolation thermique par l\'intérieur (ITI) associe isolants haute performance, pare-vapeur continu et plâtrerie BA13 acoustique.',
+        features: [
+          'Doublage thermique & phonique des murs périphériques',
+          'Isolation des combles aménageables & rampants de toiture',
+          'Isolation des planchers bas, garages et caves',
+          'Pose de pare-vapeur continu & plaques BA13 acoustiques/hydrofuges',
+          'Accompagnement éligibilité MaPrimeRénov\' & CEE'
+        ],
+        benefits: [
+          'Confort thermique et acoustique immédiat',
+          'Respect intégral de l\'esthétique extérieure de la façade',
+          'Finition plâtrerie prête à peindre'
+        ],
+        guarantees: ['Qualibat RGE', 'Garantie Décennale 10 ans', 'Matériaux certifiés ACERMI'],
+        estimatedDelay: '1 à 2 semaines',
+        bannerImage: '/images/isolation-interieure.jpg',
+        icon: 'Home'
+      },
+      {
         id: 'ravalement-facade',
         title: 'Ravalement & Traitement de Façade',
         category: 'EXTÉRIEUR & GROS ŒUVRE',

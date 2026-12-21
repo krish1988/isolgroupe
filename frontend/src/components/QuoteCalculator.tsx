@@ -17,10 +17,12 @@ import {
   Zap,
   Droplets,
   Lock,
+  Home,
 } from 'lucide-react';
 
 const servicesAvailable = [
   { id: 'Isolation Thermique (ITE)', name: 'Isolation Thermique ITE', basePrice: 120, icon: ShieldCheck },
+  { id: 'Isolation Intérieure (ITI)', name: 'Isolation Intérieure ITI', basePrice: 65, icon: Home },
   { id: 'Ravalement & Façade', name: 'Ravalement & Façade', basePrice: 65, icon: Brush },
   { id: 'Maçonnerie Générale', name: 'Maçonnerie & Gros Œuvre', basePrice: 95, icon: Hammer },
   { id: 'Peinture Extérieur', name: 'Peinture & Boiseries', basePrice: 40, icon: PaintBucket },

@@ -20,6 +20,7 @@ import {
 
 const SUBJECT_OPTIONS = [
   { value: 'Projet Isolation ITE', label: 'Isolation ITE' },
+  { value: 'Projet Isolation Intérieure (ITI)', label: 'Isolation Intérieure (ITI)' },
   { value: 'Projet Ravalement de Façade', label: 'Façade & Ravalement' },
   { value: 'Projet Maçonnerie & Gros Œuvre', label: 'Maçonnerie' },
   { value: 'Projet Rénovation Mur et Sol', label: 'Rénovation Intérieure' },

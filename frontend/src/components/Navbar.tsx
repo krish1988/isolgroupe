@@ -101,7 +101,7 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="lp-mobile-drawer">
           <a href="#metiers" onClick={() => setMobileOpen(false)} className="lp-mobile-link">
-            <span>Les 7 Corps d&apos;État</span>
+            <span>Les 8 Corps d&apos;État</span>
             <ArrowRight size={15} color="var(--isol-blue)" />
           </a>
           <a href="#showcase" onClick={() => setMobileOpen(false)} className="lp-mobile-link">

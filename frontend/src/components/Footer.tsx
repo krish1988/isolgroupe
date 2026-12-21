@@ -52,7 +52,7 @@ export default function Footer() {
             </div>
             <p style={{ color: 'var(--text-secondary)', fontSize: '14px', lineHeight: 1.7, marginBottom: '18px' }}>
               <strong>ISOL GROUPE</strong> — Entreprise générale du bâtiment basée à Huningue (68330).
-              Spécialistes de la rénovation intégrale, de l&apos;isolation extérieure ITE et du gros œuvre dans le Haut-Rhin et la région bâloise.
+              Spécialistes de la rénovation intégrale, de l&apos;isolation extérieure (ITE), intérieure (ITI) et du gros œuvre dans le Haut-Rhin et la région bâloise.
             </p>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--isol-green)', fontSize: '13px', fontFamily: 'var(--font-heading)', fontWeight: 700 }}>
               <ShieldCheck size={16} color="var(--isol-green-bright)" />
@@ -62,10 +62,11 @@ export default function Footer() {
 
           {/* Column 2: Les Métiers */}
           <div>
-            <h4 className="footer-luxury-title">Les 7 Métiers</h4>
+            <h4 className="footer-luxury-title">Les 8 Métiers</h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '14px' }}>
               <li><a href="#metiers" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Maçonnerie &amp; Gros Œuvre</a></li>
               <li><a href="#metiers" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Isolation Thermique ITE</a></li>
+              <li><a href="#metiers" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Isolation Intérieure ITI</a></li>
               <li><a href="#metiers" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Ravalement de Façade</a></li>
               <li><a href="#metiers" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Peinture &amp; Boiseries</a></li>
               <li><a href="#metiers" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Rénovation Mur &amp; Sol</a></li>

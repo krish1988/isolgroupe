@@ -17,7 +17,7 @@ export default function FAQSection() {
     },
     {
       q: 'Quels corps de métier prenez-vous en charge sans intermédiaire ?',
-      a: "ISOL Groupe réunit 7 corps d'état majeurs : Maçonnerie, Isolation thermique & phonique, Ravalement & Façade, Peinture extérieure, Rénovation murs & sols, Électricité et Plomberie. Vous bénéficiez d'un interlocuteur unique pour l'ensemble de votre chantier.",
+      a: "ISOL Groupe réunit 8 corps d'état majeurs : Maçonnerie, Isolation extérieure (ITE), Isolation intérieure (ITI), Ravalement & Façade, Peinture extérieure, Rénovation murs & sols, Électricité et Plomberie. Vous bénéficiez d'un interlocuteur unique pour l'ensemble de votre chantier.",
     },
     {
       q: 'Vos travaux sont-ils couverts par la Garantie Décennale ?',

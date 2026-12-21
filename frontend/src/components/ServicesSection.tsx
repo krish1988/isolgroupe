@@ -48,6 +48,25 @@ const servicesList: ServiceItem[] = [
     featured: true,
   },
   {
+    id: 'isolation-interieure',
+    group: 'Enveloppe & Énergie',
+    title: 'Isolation Thermique & Phonique Intérieure (ITI)',
+    category: 'Confort Thermique & Acoustique',
+    shortDesc:
+      "Doublage isolant des murs, combles aménageables, cloisons acoustiques et plafonds haute performance sans modifier la façade.",
+    fullDesc:
+      "Idéale pour les appartements, maisons de caractère ou façades préservées, l'isolation thermique et phonique par l'intérieur (ITI) améliore immédiatement le confort été comme hiver tout en renforçant l'isolation acoustique et la finition de vos pièces.",
+    features: [
+      'Doublage thermique & phonique des murs (laine de verre, laine de roche ou biosourcé)',
+      'Isolation des combles aménageables, rampants de toiture & faux plafonds',
+      'Isolation des planchers bas, garages et caves',
+      'Pare-vapeur continu, plaques BA13 acoustiques/hydrofuges & bandes prêtes à peindre',
+    ],
+    guarantees: ['Label RGE Qualibat', 'Garantie Décennale 10 ans', 'Certificats ACERMI'],
+    delay: '1 à 2 semaines',
+    image: '/images/isolation-interieure.jpg',
+  },
+  {
     id: 'ravalement',
     group: 'Enveloppe & Énergie',
     title: 'Ravalement & Traitement de Façade',
@@ -183,7 +202,7 @@ export default function ServicesSection() {
             <span>SAVOIR-FAIRE DU BÂTIMENT</span>
           </div>
           <h2 className="lp-title">
-            Les 7 Corps d&apos;État <br />
+            Les 8 Corps d&apos;État <br />
             <span className="brand-gradient">Maîtrisés par ISOL GROUPE</span>
           </h2>
           <p className="lp-subtitle">

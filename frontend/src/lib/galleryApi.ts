@@ -12,6 +12,7 @@ export interface GalleryItem {
 
 export const GALLERY_CATEGORIES = [
   'Isolation ITE',
+  'Isolation Intérieure',
   'Façade & Ravalement',
   'Maçonnerie',
   'Rénovation Intérieure',
