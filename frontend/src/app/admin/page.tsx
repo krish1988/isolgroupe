@@ -223,7 +223,7 @@ export default function AdminPage() {
         setAuthError('Adresse email ou mot de passe incorrect. Veuillez réessayer.');
       }
     } catch {
-      setAuthError('Serveur API inaccessible sur http://localhost:4000.');
+      setAuthError('Serveur API momentanément inaccessible. Veuillez réessayer.');
     } finally {
       setAuthLoading(false);
     }
@@ -706,9 +706,6 @@ export default function AdminPage() {
                 >
                   {showPassword ? <EyeOff size={17} /> : <Eye size={17} />}
                 </button>
-              </div>
-              <div style={{ fontSize: '12px', color: 'var(--text-muted)', marginTop: '8px', lineHeight: 1.5 }}>
-                Compte : <code style={{ color: 'var(--isol-blue)', fontWeight: 700 }}>contact@isolgroupe.fr</code> • Mot de passe : <code style={{ color: 'var(--isol-blue)', fontWeight: 700 }}>isol2026</code>
               </div>
             </div>
 
